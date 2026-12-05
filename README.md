@@ -122,35 +122,23 @@ Built a citation-grounded LLM quality assurance workflow combining Claude AI ext
 ### Rutgers University — Rutgers Business School
 **Lecturer | September 2025 – Present | Newark & New Brunswick, NJ**
 
-- Teach **Time Series Modeling for Business**: R, statistics, decomposition, regression, exponential smoothing, stochastic models, ARMA/ARIMA/SARIMA, ETS, residual diagnostics, cross-validation, financial and high-frequency forecasting, risk assessment and Value at Risk.
-- Teach **Management Information Systems**: MySQL Workbench, relational database design, ERDs, dependencies, table relationships, SQL queries, joins, aggregations, views, data warehouses and MySQL-to-Tableau connectivity.
-- Deliver applied Excel, KPI development, market segmentation, PivotTables, Power BI/Tableau visualization and hands-on Excel/SQL/Tableau capstone exercises.
-- Manage the full course lifecycle, instructional materials, assessments, Canvas administration, grading, accommodations, academic integrity, grader coordination and student support. **300+ students managed and mentored; average SIRS teaching evaluation 4.5/5.0.**
+- Teach Time Series Modeling for Business and Management Information Systems, covering R, statistical forecasting, SQL, database design, Excel, Power BI and Tableau.
+- Develop hands-on analytics projects and manage course delivery, assessments and academic operations. Mentored **300+ students** with an average **4.5/5.0 SIRS evaluation**.
 
 ### Ernst & Young (EY)
 **Senior Consultant / Lead — Data Analytics & Visualization | February 2022 – September 2024 | India**
 
-- Led enterprise and operational reporting requirements, stakeholder collaboration, AS-IS/source-system analysis, data-flow mapping, gap analysis, prototypes, POCs and wireframes.
-- Developed **50+ interactive Power BI dashboards and paginated reports; 500+ KPIs**. Migrated Qlik Sense and SAP BW reporting to Azure Data Lake and Power BI, reducing reporting turnaround by **40%**.
-- Built Azure pipelines using ADF, ADLS Gen2, Databricks, Synapse and Blob Storage; transformed **30TB+ raw data into 4TB+ analytics-ready datasets**, reducing data errors by **25%**.
-- Designed star schemas, fact/dimension models, SCD Types 1 & 2, semantic models, DAX measures, calculated columns, RLS, drill-through and executive dashboards. Applied Power Query (M), query folding, incremental refresh, Import/DirectQuery, composite models and DAX performance optimization.
-- Managed Power BI Desktop/Service, gateways, REST APIs, workspaces, apps, refresh, subscriptions, access and Dev/Test/Prod CI/CD deployment; automated KPI distribution and alerts through Power Automate.
-- Led BI strategy, estimation, scope, resource planning and delivery across **6 enterprise projects**, coordinating **23+ cross-functional team members**, enabling approximately **20% faster executive decision-making**.
-- Established BI governance standards, refresh monitoring, certification, naming, ownership and documentation, improving scalability, adoption and compliance by approximately **15%**.
-- Developed project governance dashboards, BRDs, RTMs, KPI glossaries, source-to-target mappings, defect logs, test cases, UAT, CMMI artifacts, SOWs, BOMs and SteerCo reports; improved audit readiness by **30%**.
-- **Business impact:** Identified 12% OPEX leakage; improved ROI tracking by 18%; reduced transportation costs by 8%; increased SLA compliance from 76% to 82%; reduced patient waiting times by approximately 18%.
-- **Migration validation:** Achieved 100% numerical reconciliation for promoter, survey and marketing reports migrated from Qlik Sense to Power BI.
+- Delivered **50+ Power BI dashboards and 500+ KPIs**, modernizing legacy reporting and reducing turnaround time by **40%**, with **100% numerical reconciliation** for selected migrated reports.
+- Built Azure ETL/ELT pipelines using ADF, ADLS, Databricks and Synapse, transforming **30TB+ into 4TB+ analytics-ready data** and reducing data errors by **25%**.
+- Led **6 enterprise projects** and coordinated **23+ cross-functional team members**, covering dimensional modeling, DAX, BI governance, CI/CD, stakeholder management and delivery.
+- Identified **12% OPEX leakage**, improved ROI tracking by **18%**, reduced transportation costs by **8%** and increased SLA compliance from **76% to 82%**.
 
-### Tata Consultancy Services (TCS) — Microsoft Xbox
+### Tata Consultancy Services (TCS)
 **Data Analyst — Business & Digital Marketing Analytics | November 2018 – November 2021 | India**
 
-- Supported **9M+ active Xbox users** across Email, Braze/In-App Mobile, In-Product, In-Dash Console and Web Push; analyzed acquisition, activation, engagement, conversion, retention, churn, re-engagement and win-back.
-- Developed cohort and behavioral segmentation, customer lifecycle analytics, audience targeting, CRM campaign measurement, marketing attribution and channel-performance analysis.
-- Built Power BI Desktop/Service and Excel dashboards for **100+ digital marketing, subscription and lifecycle KPIs**, including CAC/CPA, CTR, conversion, retention, churn, visits, orders, campaign response, ROI and LTV.
-- Worked with Adobe Audience Manager, Braze, IRIS and Epiphany on audience traits, segments, ingestion and campaign execution. Developed PMAS (Propensity Model at Scale) look-alike modeling and applied ML prediction/classification.
-- Extracted, cleansed, transformed and modeled large-scale structured and unstructured datasets using Microsoft Cosmos / SCOPE scripting, Visual Studio, U-SQL, SQL, Python, NumPy, Pandas, Azure Databricks, ADF, ADLS, Synapse and Blob Storage.
-- Served as Developer and Quality Analyst; validated outputs, resolved defects and presented recommendations to Product Managers and marketing stakeholders. Worked across **50+ Agile Scrum sprints** using Azure DevOps, improving delivery speed by **16%**.
-- **Business impact:** Improved marketing ROI by 14% and lead-to-customer conversion by 11% through spend optimization across four channels; additional campaign initiatives increased ROI by 35%+; A/B testing and cross/up-selling improved retention by 7%.
+- Supported analytics for **9M+ active users** across five digital channels, developing **100+ KPIs** and Power BI dashboards for customer lifecycle, CRM and campaign analytics.
+- Built scalable data processing and predictive analytics workflows using Cosmos/SCOPE, SQL, Python, Azure, propensity modeling and audience segmentation.
+- Improved marketing ROI by **14%**, conversion by **11%** and customer retention by **7%**; additional campaigns increased ROI by **35%+**. Contributed to **16% faster delivery** across **50+ Agile sprints**.
 
 ---
 
