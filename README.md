@@ -4,7 +4,7 @@
 
 ### Data Analytics | Business Intelligence | Power BI | Data Engineering | Data Science | AI/ML
 
-**Lecturer at Rutgers Business School · Former Senior Consultant / Lead at EY · Former Data Analyst at TCS (Microsoft Xbox)**
+**Lecturer at Rutgers Business School · Former Senior Consultant / Lead at EY · Former Data Analyst at TCS**
 
 Transforming complex data into reliable business decisions through scalable data platforms, enterprise BI, predictive analytics and applied AI.
 
