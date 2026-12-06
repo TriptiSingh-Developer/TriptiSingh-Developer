@@ -21,7 +21,7 @@ Secaucus, New Jersey, USA
 
 ## Professional Profile
 
-Data Analytics and Business Intelligence professional with **nearly 7 years of combined industry and academic experience across EY, TCS, and Rutgers University**, specializing in enterprise analytics, data visualization, BI modernization, cloud data engineering, digital marketing analytics, data science and applied AI/ML. Currently a Lecturer at Rutgers Business School pursuing a Master of Information Technology & Analytics (GPA: 3.92/4.00).
+Data Analytics and Business Intelligence professional with **6+ years of combined industry and academic experience across EY, TCS, and Rutgers University**, specializing in enterprise analytics, data visualization, BI modernization, cloud data engineering, digital marketing analytics, data science and applied AI/ML. Currently a Lecturer at Rutgers Business School pursuing a Master of Information Technology & Analytics (GPA: 3.92/4.00).
 
 Experienced in end-to-end analytics delivery, including requirements gathering, source-system analysis, ETL/ELT, data warehousing, semantic modeling, KPI development, dashboard design, testing, performance optimization, CI/CD, data governance and production handover. Combines Power BI, DAX, Tableau, SQL, Excel, Python, R, Microsoft Fabric, Azure Databricks, ADF, AWS, forecasting, machine learning and generative AI with stakeholder management, technical leadership and cross-functional collaboration.
 
